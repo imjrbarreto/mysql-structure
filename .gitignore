@@ -1,0 +1,37 @@
+# MySQL / MariaDB internal files
+*.frm
+*.ibd
+*.MYD
+*.MYI
+*.MAI
+*.MAD
+*.pid
+*.err
+*.log
+aria_log.*
+aria_log_control
+ib_logfile*
+ibdata*
+
+# XAMPP / MySQL data folders
+mysql/
+performance_schema/
+phpmyadmin/
+test/
+
+# Environment / private files
+.env
+.env.local
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
